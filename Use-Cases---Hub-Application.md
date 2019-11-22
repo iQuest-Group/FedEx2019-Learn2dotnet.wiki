@@ -35,13 +35,3 @@
 ## send manual action to a device
 ## device sends event to hub
 ## create scenario (event -> action)
-
-# Devices Application
-* Create a new device
-* Delete a device
-* Turn On
-* Turn Off
-* Send event
-* Action received
-* Firmware update received
-* Turn Pairing mode on
