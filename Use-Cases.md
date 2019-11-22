@@ -7,7 +7,7 @@
     * Add in devices list all devices the responded to the ping
 ## Unpairing a device
 * Actor: Admin
-* Action: Selects device delete action in UI
+* Action: Clicks the delete button of a Device
 * Steps
     * Remove device from the list
 ## Device goes On
