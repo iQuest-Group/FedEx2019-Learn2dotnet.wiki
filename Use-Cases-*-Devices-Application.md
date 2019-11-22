@@ -1,7 +1,9 @@
 # General Use Cases
 
 ## Create a new device
+TBD
 ## Delete a device
+TBD
 
 # Per Device Use Cases
 
@@ -35,5 +37,9 @@
 * Steps:
     * Sends the event text to Hub (using existing TcpClient)
 
-## Action received
-## Firmware update received
+## Received action
+* Actor: Hub
+* Action: Sends action text to Device
+* Steps:
+    * Interprets the action
+    * Executes the action
