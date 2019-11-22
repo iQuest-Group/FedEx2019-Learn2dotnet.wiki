@@ -7,14 +7,14 @@ TBD
 
 # Per Device Use Cases
 
-## Turn Pairing mode on (for a Device)
+## Pairing a Device with the Hub
 * Actor: User
-* Action: Clicks the Pairing button
+* Action: Clicks the Pairing button (of a Device)
 * Steps:
-    * Start a TCP Listener
+    * Starts listening (create a TCP Listener)
     * Receive ping from HUB
-    * Stop the TCP Listener
-    * Sends pong to HUB
+    * Stops listening ( stops the TCP Listener)
+    * Sends Guid to Hub
     * Receive Hub Info (ip + port of the Hub's listener)
     * Store Hub Info
     * Connect to Hub (ip + port received from Hub)
