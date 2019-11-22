@@ -1,5 +1,5 @@
-![](https://imgur.com/rgdjLlD)
+![](https://i.imgur.com/rgdjLlD.jpg)
 
-![](https://imgur.com/a/lp1AUL3)
+![](https://i.imgur.com/b7lBU2q.jpg)
 
-![](https://imgur.com/RuP2yEZ)
+![](https://i.imgur.com/RuP2yEZ.jpg)
