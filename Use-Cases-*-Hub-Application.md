@@ -1,7 +1,7 @@
 # Hub Application
-## Pairing a device with the Hub
+## Pairing devices with the Hub
 * Actor: Admin
-* Action: Clicks the pairing button.
+* Action: Clicks the Pairing button.
 * Steps:
     * Send a ping on each ports
     * Receive Device Guid
