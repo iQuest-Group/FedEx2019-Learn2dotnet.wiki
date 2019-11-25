@@ -1,10 +1,3 @@
-# General Use Cases
-
-## Create a new device
-TBD
-## Delete a device
-TBD
-
 # Per Device Use Cases
 
 ## Pairing a Device with the Hub
@@ -43,3 +36,10 @@ TBD
 * Steps:
     * Interprets the action
     * Executes the action
+
+# General Use Cases
+
+## Create a new device
+TBD
+## Delete a device
+TBD
