@@ -1,1 +1,1 @@
-nothing
+![](images/architecture.png)
